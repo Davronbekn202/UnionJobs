@@ -1,0 +1,48 @@
+# Binaries & Build Artifacts
+/backend/bin/
+/backend/server
+/frontend/dist/
+/frontend/node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+
+# Maxfiy sozlamalar
+.env
+.env.*
+!.env.example
+
+# Go (backend)
+backend/bin/
+backend/server
+*.exe
+*.test
+*.out
+
+# Node / Vite (frontend)
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Loglar va vaqtinchalik fayllar
+*.log
+tmp/
+
+# Arxiv va baza nusxalari
+*.zip
+*.sql.gz
+*.dump
+
+# Editor va tizim
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
